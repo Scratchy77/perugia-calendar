@@ -4,11 +4,11 @@ PRODID:-//Perugia Calcio//Calendario//IT
 CALSCALE:GREGORIAN
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
-UID:Perugia-Atalanta U23-20261220
-DTSTAMP:20261214T152003Z
+UID:AC Perugia Calcio-Atalanta U23-20261220
+DTSTAMP:20261218T061826Z
 DTSTART:20261220T143000
 DTEND:20261220T163000
-SUMMARY:🏠 Perugia vs Atalanta U23 (Serie C, Group B)
+SUMMARY:🏠 AC Perugia Calcio vs Atalanta U23 (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -17,11 +17,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Ostiamare-Perugia-20270104
-DTSTAMP:20261214T152003Z
+UID:AS Ostiamare Lido Calcio-AC Perugia Calcio-20270104
+DTSTAMP:20261218T061826Z
 DTSTART:20270104T203000
 DTEND:20270104T223000
-SUMMARY:✈️ Ostiamare vs Perugia (Serie C, Group B)
+SUMMARY:✈️ AS Ostiamare Lido Calcio vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -30,11 +30,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Vis Pesaro-20270110
-DTSTAMP:20261214T152003Z
-DTSTART:20270110T150000
-DTEND:20270110T170000
-SUMMARY:🏠 Perugia vs Vis Pesaro (Serie C, Group B)
+UID:AC Perugia Calcio-Vis Pesaro 1898-20270110
+DTSTAMP:20261218T061826Z
+DTSTART:20270110T143000
+DTEND:20270110T163000
+SUMMARY:🏠 AC Perugia Calcio vs Vis Pesaro 1898 (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -43,11 +43,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Pineto-Perugia-20270117
-DTSTAMP:20261214T152003Z
-DTSTART:20270117T150000
-DTEND:20270117T170000
-SUMMARY:✈️ Pineto vs Perugia (Serie C, Group B)
+UID:Pineto Calcio-AC Perugia Calcio-20270116
+DTSTAMP:20261218T061826Z
+DTSTART:20270116T173000
+DTEND:20270116T193000
+SUMMARY:✈️ Pineto Calcio vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -56,11 +56,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Ravenna-20270124
-DTSTAMP:20261214T152003Z
-DTSTART:20270124T150000
-DTEND:20270124T170000
-SUMMARY:🏠 Perugia vs Ravenna (Serie C, Group B)
+UID:AC Perugia Calcio-Ravenna FC-20270124
+DTSTAMP:20261218T061826Z
+DTSTART:20270124T173000
+DTEND:20270124T193000
+SUMMARY:🏠 AC Perugia Calcio vs Ravenna FC (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -69,11 +69,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Spezia-Perugia-20270131
-DTSTAMP:20261214T152003Z
-DTSTART:20270131T150000
-DTEND:20270131T170000
-SUMMARY:✈️ Spezia vs Perugia (Serie C, Group B)
+UID:Spezia Calcio-AC Perugia Calcio-20270131
+DTSTAMP:20261218T061826Z
+DTSTART:20270131T173000
+DTEND:20270131T193000
+SUMMARY:✈️ Spezia Calcio vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -82,11 +82,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Grosseto-20270207
-DTSTAMP:20261214T152003Z
-DTSTART:20270207T150000
-DTEND:20270207T170000
-SUMMARY:🏠 Perugia vs Grosseto (Serie C, Group B)
+UID:AC Perugia Calcio-US Grosseto 1912-20270207
+DTSTAMP:20261218T061826Z
+DTSTART:20270207T181500
+DTEND:20270207T201500
+SUMMARY:🏠 AC Perugia Calcio vs US Grosseto 1912 (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -95,11 +95,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Reggiana-Perugia-20270210
-DTSTAMP:20261214T152003Z
-DTSTART:20270210T150000
-DTEND:20270210T170000
-SUMMARY:✈️ Reggiana vs Perugia (Serie C, Group B)
+UID:AC Reggiana 1919-AC Perugia Calcio-20270211
+DTSTAMP:20261218T061826Z
+DTSTART:20270211T203000
+DTEND:20270211T223000
+SUMMARY:✈️ AC Reggiana 1919 vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -108,11 +108,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Gubbio-20270214
-DTSTAMP:20261214T152003Z
-DTSTART:20270214T150000
-DTEND:20270214T170000
-SUMMARY:🏠 Perugia vs Gubbio (Serie C, Group B)
+UID:AC Perugia Calcio-AS Gubbio 1910-20270214
+DTSTAMP:20261218T061826Z
+DTSTART:20270214T143000
+DTEND:20270214T163000
+SUMMARY:🏠 AC Perugia Calcio vs AS Gubbio 1910 (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -121,11 +121,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Vado-Perugia-20270221
-DTSTAMP:20261214T152003Z
-DTSTART:20270221T150000
-DTEND:20270221T170000
-SUMMARY:✈️ Vado vs Perugia (Serie C, Group B)
+UID:FC Vado-AC Perugia Calcio-20270220
+DTSTAMP:20261218T061826Z
+DTSTART:20270220T143000
+DTEND:20270220T163000
+SUMMARY:✈️ FC Vado vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -134,11 +134,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Campobasso FC-20270228
-DTSTAMP:20261214T152003Z
-DTSTART:20270228T150000
-DTEND:20270228T170000
-SUMMARY:🏠 Perugia vs Campobasso FC (Serie C, Group B)
+UID:AC Perugia Calcio-Campobasso FC-20270227
+DTSTAMP:20261218T061826Z
+DTSTART:20270227T173000
+DTEND:20270227T193000
+SUMMARY:🏠 AC Perugia Calcio vs Campobasso FC (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -147,11 +147,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Pescara-Perugia-20270303
-DTSTAMP:20261214T152003Z
-DTSTART:20270303T150000
-DTEND:20270303T170000
-SUMMARY:✈️ Pescara vs Perugia (Serie C, Group B)
+UID:Delfino Pescara 1936-AC Perugia Calcio-20270302
+DTSTAMP:20261218T061826Z
+DTSTART:20270302T203000
+DTEND:20270302T223000
+SUMMARY:✈️ Delfino Pescara 1936 vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -160,11 +160,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Guidonia Montecelio 1937-20270307
-DTSTAMP:20261214T152003Z
-DTSTART:20270307T150000
-DTEND:20270307T170000
-SUMMARY:🏠 Perugia vs Guidonia Montecelio 1937 (Serie C, Group B)
+UID:AC Perugia Calcio-Guidonia Montecelio 1937 FC-20270306
+DTSTAMP:20261218T061826Z
+DTSTART:20270306T173000
+DTEND:20270306T193000
+SUMMARY:🏠 AC Perugia Calcio vs Guidonia Montecelio 1937 FC (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -173,11 +173,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Pianese-20270314
-DTSTAMP:20261214T152003Z
+UID:AC Perugia Calcio-US Pianese-20270314
+DTSTAMP:20261218T061826Z
 DTSTART:20270314T150000
 DTEND:20270314T170000
-SUMMARY:🏠 Perugia vs Pianese (Serie C, Group B)
+SUMMARY:🏠 AC Perugia Calcio vs US Pianese (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -186,11 +186,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Torres-Perugia-20270321
-DTSTAMP:20261214T152003Z
+UID:SEF Torres 1903-AC Perugia Calcio-20270321
+DTSTAMP:20261218T061826Z
 DTSTART:20270321T150000
 DTEND:20270321T170000
-SUMMARY:✈️ Torres vs Perugia (Serie C, Group B)
+SUMMARY:✈️ SEF Torres 1903 vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -199,11 +199,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Sambenedettese-20270327
-DTSTAMP:20261214T152003Z
+UID:AC Perugia Calcio-US Sambenedettese-20270327
+DTSTAMP:20261218T061826Z
 DTSTART:20270327T150000
 DTEND:20270327T170000
-SUMMARY:🏠 Perugia vs Sambenedettese (Serie C, Group B)
+SUMMARY:🏠 AC Perugia Calcio vs US Sambenedettese (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -212,11 +212,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:US Livorno 1915-Perugia-20270404
-DTSTAMP:20261214T152003Z
+UID:US Livorno 1915-AC Perugia Calcio-20270404
+DTSTAMP:20261218T061826Z
 DTSTART:20270404T150000
 DTEND:20270404T170000
-SUMMARY:✈️ US Livorno 1915 vs Perugia (Serie C, Group B)
+SUMMARY:✈️ US Livorno 1915 vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -225,11 +225,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Latina-Perugia-20270411
-DTSTAMP:20261214T152003Z
+UID:Latina Calcio 1932-AC Perugia Calcio-20270411
+DTSTAMP:20261218T061826Z
 DTSTART:20270411T150000
 DTEND:20270411T170000
-SUMMARY:✈️ Latina vs Perugia (Serie C, Group B)
+SUMMARY:✈️ Latina Calcio 1932 vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -238,11 +238,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Perugia-Forlì-20270418
-DTSTAMP:20261214T152003Z
+UID:AC Perugia Calcio-Forlì FC-20270418
+DTSTAMP:20261218T061826Z
 DTSTART:20270418T150000
 DTEND:20270418T170000
-SUMMARY:🏠 Perugia vs Forlì (Serie C, Group B)
+SUMMARY:🏠 AC Perugia Calcio vs Forlì FC (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -251,11 +251,11 @@ DESCRIPTION:Partita tra poco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Atalanta U23-Perugia-20270425
-DTSTAMP:20261214T152003Z
+UID:Atalanta U23-AC Perugia Calcio-20270425
+DTSTAMP:20261218T061826Z
 DTSTART:20270425T150000
 DTEND:20270425T170000
-SUMMARY:✈️ Atalanta U23 vs Perugia (Serie C, Group B)
+SUMMARY:✈️ Atalanta U23 vs AC Perugia Calcio (Serie C, Group B)
 DESCRIPTION:Serie C, Group B\n\nForza Grifo 🤍❤️\n\nSe sei soddisfatto del calendario, offrimi un caffè ☕\nhttps://paypal.me/Scratchy77/1
 BEGIN:VALARM
 TRIGGER:-PT1H
